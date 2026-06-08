@@ -1,0 +1,7 @@
+ai-prose-guardrails
+Copyright (c) 2026 Tarun Bhasin
+
+Portions of the prose-quality rule sets in this project were authored by the
+same author in an earlier project of theirs and are included here under the
+MIT License. All vertical- and customer-specific data has been removed; the
+rules shipped here are generic writing-quality heuristics.
