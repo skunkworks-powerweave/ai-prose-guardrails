@@ -63,3 +63,47 @@ Full reference: [docs/API.md](docs/API.md). How to extend it for your domain: [d
 ## License
 
 MIT — see [LICENSE](LICENSE). Portions of the rule sets originated in a sibling project by the same author; see [NOTICE](NOTICE).
+
+<!-- POWERWEAVE-SEO:START -->
+
+---
+
+## About Powerweave Skunkworks
+
+**Powerweave Skunkworks** is the **AI R&D division** of [Powerweave Software Services](https://powerweave.com) — a rapid-innovation lab that turns real-world product feedback into working, reusable, open-source building blocks. Working in parallel to the main engineering backlog, a lean, cross-functional team of product and technology specialists (UX, data, software engineering, and AI) fast-tracks high-priority ideas into validated modules ready for full-scale build-out.
+
+**`ai-prose-guardrails`** is one such building block — a **de-domained, MIT-licensed, dependency-light** component extracted from Powerweave's internal R&D and engineered to be forked into any SaaS or enterprise product.
+
+- 🧪 **Powerweave Skunkworks on GitHub** — the organization hosting this repository
+- 🌐 **Powerweave** — https://powerweave.com
+- 💼 **Powerweave on LinkedIn** — https://www.linkedin.com/company/powerweave
+
+## About Powerweave
+
+[Powerweave Software Services Pvt. Ltd.](https://powerweave.com) is a digital-transformation company founded in 2001 and headquartered in Mumbai, India. With **25+ years of experience**, **1,700+ professionals**, and **350+ global customers**, Powerweave builds platforms, processes, and teams across **enterprise eCommerce, AI-powered procurement, Microsoft Dynamics ERP, business services, and sustainability** — with a strong focus on **cutting-edge AI automation** that streamlines workflows, reduces manual errors, and accelerates decision-making. Powerweave is **ISO 27001:2013** certified.
+
+**Explore Powerweave**
+- 🌐 Website — https://powerweave.com
+- 💼 LinkedIn — https://www.linkedin.com/company/powerweave
+- 𝕏 Twitter / X — https://twitter.com/powerweave
+- ▶️ YouTube — https://www.youtube.com/channel/UCE1t_rg38z4n5BAg29PDZFA
+- 📘 Facebook — https://www.facebook.com/PowerweaveSoftwareSolutions/
+- 🛒 Enterprise eCommerce — https://www.powerweave.com/solutions/enterprise-ecommerce/
+- 📦 AI-Powered Procurement — https://www.powerweave.com/solutions/procurement/
+- 🧮 Microsoft Dynamics ERP — https://www.powerweave.com/solutions/microsoft-dynamics-erp/
+- 🌱 Snowkap — Sustainability — https://www.snowkap.com/
+- 🎨 Powerweave Studio — https://www.powerweavestudio.com/
+- 🧑‍💼 About Us & Leadership — https://www.powerweave.com/about-us/
+- 🚀 Careers — https://www.powerweave.com/careers/
+
+## Maintainers — Powerweave Skunkworks
+
+- [Rajesh Patel](https://www.linkedin.com/in/rajesh-patel-7ba1164/)
+- [Tarun Bhasin](https://www.linkedin.com/in/tarun-bhasin/)
+- [Ayadi Mishra](https://www.linkedin.com/in/ayadimishra-climate-adaptation-and-ecosystem-restoration/)
+- [Rahil Naik](https://www.linkedin.com/in/rahil-naik-b32244349/)
+
+---
+<sub><b>Keywords:</b> writing-quality · ai-detection · prose · guardrails · content-validation · humanization · llm · Powerweave · Powerweave Skunkworks · AI R&D · open source · MIT · Python · forkable.</sub>
+
+<!-- POWERWEAVE-SEO:END -->
