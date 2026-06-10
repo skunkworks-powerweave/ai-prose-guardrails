@@ -74,7 +74,7 @@ MIT — see [LICENSE](LICENSE). Portions of the rule sets originated in a siblin
 
 **`ai-prose-guardrails`** is one such building block — a **de-domained, MIT-licensed, dependency-light** component extracted from Powerweave's internal R&D and engineered to be forked into any SaaS or enterprise product.
 
-- 🧪 **Powerweave Skunkworks on GitHub** — the organization hosting this repository
+- 🧪 **Powerweave Skunkworks on GitHub** — https://github.com/skunkworks-powerweave
 - 🌐 **Powerweave** — https://powerweave.com
 - 💼 **Powerweave on LinkedIn** — https://www.linkedin.com/company/powerweave
 
